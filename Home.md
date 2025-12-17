@@ -1,3 +1,7 @@
+## 🚧 The WIKI is under construction.
+
+---
+
 # About the Shmøergh Moduleur
 
 The Shmøergh Moduleur is fully analog, DIY-friendly modular synthesizer system based on the circuit blocks of the original [Shmøergh Hog](https://www.shmoergh.com/hog/). The instrument is built from discrete modules — oscillators, filters, VCAs, utilities, and a digital “Brain” module — that can be used in a pre-patched configuration or integrated into any Eurorack system.
