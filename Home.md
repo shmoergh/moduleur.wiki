@@ -1,18 +1,20 @@
-## 🚧 The Build Guide is under construction.
+🚧🚧🚧
+NOTE: The Build Guide is under construction.
+🚧🚧🚧
 
 ---
 
 # Shmøergh Moduleur Build Guide
 
-This WIKI contains a detailed build guide for the Shmøergh Moduleur.
+This guide helps you build the Shmøergh Moduleur. Before jumping into ordering PCBs and soldering **read it carefully** to understand the high level design choices and have an idea about the size of the project.
 
-# Build sequence
+As the name implies the Moduleur consists of individual modules which make up a pretty cool synth at the end. Each module is designed the same way so if you can build one, you pretty much will be able to build all of them. With that said, we recommend to build and test each module individually. Also note that the modules have dedicated README files which contain important module specific information such as tuning and hacking options.
 
-Each module is isolated and documented separately so it can be assembled, modified, or reused independently. There are however common build steps throughout the build which we explain and detail in this build guide. So we highly recommend the following build sequence:
+Once you finished all modules you can build an original Moduleur enclosure to house your modules, or make Eurorack panels and drop the modules in a case.
 
-1. **Read this guide thoroughly** to understand the high level design choices and the common build steps for all modules
-2. Build and test each module individually. Each module has a dedicated README file. Make sure to read it so you'll know all the specific instructions for the given module.
-3. Build the enclosure or use the modules in your Eurorack setup
+# Table of contents
+
+
 
 # Issues, contribution & disclaimer
 
