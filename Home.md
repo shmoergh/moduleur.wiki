@@ -27,8 +27,3 @@ Once you finished all modules you can build an original Moduleur enclosure to ho
 - [Enclosure options](https://github.com/shmoergh/moduleur/wiki/07-—-Enclosure-options)
 - [Building the Moduleur enclosure](https://github.com/shmoergh/moduleur/wiki/08-—-Building-the-Moduleur-enclosure)
 - [Using in Eurorack](https://github.com/shmoergh/moduleur/wiki/09-—-Using-in-Eurorack)
-
-
-# Issues, contribution & disclaimer
-
-Please read the main repo README for contribution guidelines, license info and disclaimer.
