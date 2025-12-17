@@ -6,7 +6,7 @@
 
 This WIKI contains a detailed build guide for the Shmøergh Moduleur.
 
-## Build sequence
+# Build sequence
 
 Each module is isolated and documented separately so it can be assembled, modified, or reused independently. There are however common build steps throughout the build which we explain and detail in this build guide. So we highly recommend the following build sequence:
 
