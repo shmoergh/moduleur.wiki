@@ -16,6 +16,6 @@ You need to thoroughly understand how each module of the Moduleur works before y
 
 # Time
 
-**So how long does it take to build a Moduleur?**
+**How long does it take to build a Moduleur?**
 
 If you have the PCBs and components it takes a few hours to build a module, and about a weekend to build the whole Moduleur depending on your experience level in synth DIY and electronics.
