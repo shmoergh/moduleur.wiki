@@ -48,6 +48,8 @@ Moduleur modules are built as a **stack of PCBs** mounted behind the front panel
 
 <img src="https://github.com/user-attachments/assets/ac5b8f98-b945-49f7-9a24-d2fe2f9e5d63" />
 
+![526785602-45fe7d65-75ba-4da5-8974-eae64c340a32-2](https://github.com/user-attachments/assets/e647bd37-4a76-4fab-a4d0-9a95ab173c67)
+
 Here's the physical board stack setup:
 
 <img src="https://github.com/user-attachments/assets/ea78cb59-b2bc-46df-b434-d8d516304d8c" />
