@@ -46,10 +46,11 @@ With patch cables inserted, the system behaves like a fully modular synthesizer.
 
 Moduleur modules are built as a **stack of PCBs** mounted behind the front panel. 
 
-<img alt="image" src="https://github.com/user-attachments/assets/ac5b8f98-b945-49f7-9a24-d2fe2f9e5d63" />
+<img src="https://github.com/user-attachments/assets/ac5b8f98-b945-49f7-9a24-d2fe2f9e5d63" />
 
 Here's the physical board stack setup:
-<img alt="CleanShot 2025-12-17 at 23 03 28@2x" src="https://github.com/user-attachments/assets/01536534-3e15-4987-9ca1-c3ee7dd50cfb" />
+
+<img src="https://github.com/user-attachments/assets/ea78cb59-b2bc-46df-b434-d8d516304d8c" />
 
 - The **UI board** is mechanically connected to the Moduleur frontplate or a Eurorack panel via **M3x10mm threaded spacers and M3 screws**
 - The **Core board** is electrically connected to the **UI board** via pin headers and sockets. It doesn't matter if you use headers on the Core board and sockets on the UI board or vice-versa.
