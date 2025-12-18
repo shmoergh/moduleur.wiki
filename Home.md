@@ -19,39 +19,34 @@ Once you finished all modules you can build an original **Moduleur enclosure** t
 
 # Contents
 
-[Overview](https://github.com/shmoergh/moduleur/wiki)
-[Prerequisites](https://github.com/shmoergh/moduleur/wiki/Prerequisites)
+[Overview](https://github.com/shmoergh/moduleur/wiki)<br>
+[Prerequisites](https://github.com/shmoergh/moduleur/wiki/Prerequisites)<br>
 [Build steps](https://github.com/shmoergh/moduleur/wiki/Build-steps)
 
 <br>
 
 ## Electronics
 
-[Electronics design](https://github.com/shmoergh/moduleur/wiki/Electronics-design)
-
-[PCB structure](https://github.com/shmoergh/moduleur/wiki/PCB-structure)
-
-[Ordering PCBs and components](https://github.com/shmoergh/moduleur/wiki/Ordering-PCBs-and-components)
-
-[Building modules](https://github.com/shmoergh/moduleur/wiki/Building-modules)
-
-[Powering modules](https://github.com/shmoergh/moduleur/wiki/Powering-modules)
-
+[Electronics design](https://github.com/shmoergh/moduleur/wiki/Electronics-design)<br>
+[PCB structure](https://github.com/shmoergh/moduleur/wiki/PCB-structure)<br>
+[Ordering PCBs and components](https://github.com/shmoergh/moduleur/wiki/Ordering-PCBs-and-components)<br>
+[Building modules](https://github.com/shmoergh/moduleur/wiki/Building-modules)<br>
+[Powering modules](https://github.com/shmoergh/moduleur/wiki/Powering-modules)<br>
 [Hardware for electronics](https://github.com/shmoergh/moduleur/wiki/Additional-hardware-for-electronics)
 
 <br>
 
 ## Enclosure
 
-[Enclosure design](https://github.com/shmoergh/moduleur/wiki/Enclosure-design)
-[Manufacturing](https://github.com/shmoergh/moduleur/wiki/Enclosure-manufacturing)
-[Building the enclosure](https://github.com/shmoergh/moduleur/wiki/Enclosure-build)
+[Enclosure design](https://github.com/shmoergh/moduleur/wiki/Enclosure-design)<br>
+[Manufacturing](https://github.com/shmoergh/moduleur/wiki/Enclosure-manufacturing)<br>
+[Building the enclosure](https://github.com/shmoergh/moduleur/wiki/Enclosure-build)<br>
 [Assemble modules in enclosure](https://github.com/shmoergh/moduleur/wiki/Assemble-modules-in-enclosure)
 
 <br>
 
 ## Misc
-[Eurorack](https://github.com/shmoergh/moduleur/wiki/Using-in-Eurorack)
+[Eurorack](https://github.com/shmoergh/moduleur/wiki/Using-in-Eurorack)<br>
 [FAQ](https://github.com/shmoergh/moduleur/wiki/FAQ)
 
 
