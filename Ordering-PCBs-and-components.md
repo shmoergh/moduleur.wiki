@@ -46,6 +46,8 @@ For the through-hole components you'll find a `[module-name]-full-bom.csv` file 
 
 > The full BOM files contain both the SMD _and_ the through-hole components. If you use JLCPCB to assemble the SMD components, obviously you need to only order through-hole components.
 
+<br>
+
 ## Pots
 
 We mostly use 25mm tall Bournes `PTV09-A` type of pots on the Moduleur, but anything else with the same footprint will work. Also, you can use 20mm tall pots, we just went with the 25mm because they look better 😎 
