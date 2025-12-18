@@ -50,7 +50,7 @@ For the through-hole components you'll find a `[module-name]-full-bom.csv` file 
 
 ## Pots
 
-We mostly use 25mm tall Bournes `PTV09-A` type of pots on the Moduleur, but anything else with the same footprint will work. Also, you can use 20mm tall pots, we just went with the 25mm because they look better 😎 
+We mostly use 25mm tall Bournes `PTV09-A` type of pots on the Moduleur, but other pots with the same footprint will work. Also, you can use 20mm tall pots, we just went with the 25mm because they look better 😎 
 
 ## Pot caps
 
