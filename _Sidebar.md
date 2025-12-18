@@ -10,7 +10,7 @@
 ### [PCB structure](https://github.com/shmoergh/moduleur/wiki/PCB-structure)
 ### [Ordering PCBs and components](https://github.com/shmoergh/moduleur/wiki/Ordering-PCBs-and-components)
 ### [Building modules](https://github.com/shmoergh/moduleur/wiki/Building-modules)
-### [Power cables](https://github.com/shmoergh/moduleur/wiki/Powering-modules)
+### [Powering modules](https://github.com/shmoergh/moduleur/wiki/Powering-modules)
 
 
 ## Enclosure
