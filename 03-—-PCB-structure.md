@@ -64,3 +64,7 @@ The default patch PCB can be omitted or ignored if the module is used in a fully
 Make sure to mix and match male/male and female/male spacers.
 
 Electrical connections between the boards are made exclusively through the pin header/socket interfaces shown in the diagram.
+
+# Power
+
+TK
