@@ -12,7 +12,7 @@
 ### [PCB structure](https://github.com/shmoergh/moduleur/wiki/PCB-structure)
 ### [Hardware for electronics](https://github.com/shmoergh/moduleur/wiki/Additional-hardware-for-electronics)
 ### [Ordering PCBs](https://github.com/shmoergh/moduleur/wiki/Ordering-PCBs-and-components)
-### [Ordering electronic components](https://github.com/shmoergh/moduleur/wiki/Ordering-electronic-components)
+### [Ordering through-hole components](https://github.com/shmoergh/moduleur/wiki/Ordering-electronic-components)
 ### [Building modules](https://github.com/shmoergh/moduleur/wiki/Building-modules)
 ### [Powering modules](https://github.com/shmoergh/moduleur/wiki/Powering-modules)
 
