@@ -23,6 +23,6 @@ Once you finished all modules you can build an original Moduleur enclosure to ho
 - [Building PCBs](https://github.com/shmoergh/moduleur/wiki/05-—-Building-PCBs)
 
 #### Enclosure
-- [Enclosure options](https://github.com/shmoergh/moduleur/wiki/07-—-Enclosure-options)
-- [Building the Moduleur enclosure](https://github.com/shmoergh/moduleur/wiki/08-—-Building-the-Moduleur-enclosure)
-- [Using in Eurorack](https://github.com/shmoergh/moduleur/wiki/09-—-Using-in-Eurorack)
+- [Enclosure options](https://github.com/shmoergh/moduleur/wiki/06-—-Enclosure-options)
+- [Building the Moduleur enclosure](https://github.com/shmoergh/moduleur/wiki/07-—-Building-the-Moduleur-enclosure)
+- [Using in Eurorack](https://github.com/shmoergh/moduleur/wiki/08-—-Using-in-Eurorack)
