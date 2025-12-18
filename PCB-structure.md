@@ -25,7 +25,7 @@ Use this if you plan to use the modules in your own case.
 
 <img src="https://github.com/user-attachments/assets/ac6f63bd-7556-4eb8-8a26-76de8519ffaf" />
 
-<br>
+<br><br>
 
 # Modules
 
