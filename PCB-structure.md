@@ -31,8 +31,8 @@ Use this if you plan to use the modules in your own case.
 
 Each module are split into two physical PCBs:
 
-1. a Core PCB
-2. and a UI PCB
+1. A Core PCB
+2. And a UI PCB
 
 ## Core PCB
 The Core PCB contains the core functions of a module:
