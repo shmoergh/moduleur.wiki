@@ -60,7 +60,7 @@ The two boards connect to each other through pin headers and sockets, and using 
 
 Some simpler modules only use a Core PCB, while others use both a Core and a UI PCB.
 
-# Default patch PCB
+# Default patch
 
 In addition to the individual modules, the Moduleur includes a **default patch PCB**.
 
