@@ -8,7 +8,7 @@ The default patch PCB is passive, no need for power cables for that.
 
 # Making power cables for the Moduleur enclosure
 
-Due to the limited space, if you're using the modules in the Moduleur enclosure you'll need **four custom Eurorack power cables** with an extra floating 2x5 pin socket on each cable — this allows one cable to power two modules.
+Due to the limited space, if you're using the modules in the Moduleur enclosure you'll need **four custom Eurorack power cables**, each with an extra floating 2x5 pin socket — this allows one cable to power two modules.
 
 Fortunately it's very simple to create these cables, here's a video how:
 
