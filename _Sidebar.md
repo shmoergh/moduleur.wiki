@@ -1,8 +1,8 @@
-## Moduleur Build Guide
+# Moduleur Build Guide
 
-[Overview](https://github.com/shmoergh/moduleur/wiki)
+### [Overview](https://github.com/shmoergh/moduleur/wiki)
 
-[Prerequisites](https://github.com/shmoergh/moduleur/wiki/Prerequisites)
+### [Prerequisites](https://github.com/shmoergh/moduleur/wiki/Prerequisites)
 
 ---
 
