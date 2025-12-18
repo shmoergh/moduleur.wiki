@@ -16,6 +16,23 @@ We assume that you know how to read schematics, you can solder, so this build gu
 
 Once you finished the Core and UI boards you'll need to connect them via pin headers and sockets, and using M3x12mm spacers. **We highly recommend unplugging all existing modules from the power supply before testing new modules for the first time.**
 
+# Powering the modules
+
+Each module's Core board has a standard **10 pin** Eurorack power connector. The PSU has **16 pin** power connectors. This means you'll need 10 wire Eurorack cables to connect the modules to the PSU.
+
+[TK photos]
+
+The default patch PCB is passive, no need for power cables for that.
+
+## Making power cables for the Moduleur enclosure
+
+Due to the limited space, if you're using the modules in the Moduleur enclosure you'll need **4x custom Eurorack power cables** with an extra floating 2x5 pin socket on each cable — this allows one cable to power two modules.
+
+Fortunately it's very simple to create these cables, here's a video how:
+
+[TK: video]
+
+
 # Connecting the Default patch board
 
 The default patch board is the last one you need to connect to the system. The default patch board goes through the Core board (without connecting to it electrically) and connects to the UI boards. Because of this setup you'll need to use long (12-15mm) pin headers on the default patch board.
