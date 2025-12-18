@@ -63,9 +63,8 @@ The two boards connect to each other through pin headers and sockets, and using 
 
 ![526785602-45fe7d65-75ba-4da5-8974-eae64c340a32-2](https://github.com/user-attachments/assets/e647bd37-4a76-4fab-a4d0-9a95ab173c67)
 
-Some simpler modules only use a Core PCB, while others use both a Core and a UI PCB.
 
-<br>
+<br><br>
 
 # Default patch
 
