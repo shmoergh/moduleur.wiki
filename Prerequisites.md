@@ -1,6 +1,4 @@
-# Knowledge and skills
-
-The Moduleur is not a beginner project and you are expected to be comfortable with reading schematics, following revision notes, and doing basic debugging.
+The Moduleur is not a beginner project and you are expected to be comfortable with ordering PCBs, reading schematics, following revision notes, and doing basic electronics debugging.
 
 You need to thoroughly understand how each module of the Moduleur works before you assembly one. The best way to do that is to study the provided KiCAD schematics and PCB files.
 
