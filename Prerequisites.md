@@ -6,6 +6,7 @@ You need to thoroughly understand how each module of the Moduleur works before y
 
 # Tools
 
+### Electronics
 - Your computer to keep track of the schematics and PCBs. You’ll need to install [KiCAD 9](https://www.kicad.org/?ref=shmoergh.com) or higher, it’s free
 - Soldering station and smoke extractor
 - Oscilloscope
@@ -13,6 +14,9 @@ You need to thoroughly understand how each module of the Moduleur works before y
 - Tuner with line input, or an audio interface to tune the oscillators
 - Precision screwdrivers, pliers
 - A controller with CV/Gate output (e.g. Arturia Keystep) [recommended], or a MIDI keyboard
+
+### Enclosure
+- M3 and M4 screwdrivers
 
 # Time
 
