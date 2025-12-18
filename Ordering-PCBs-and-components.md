@@ -24,6 +24,8 @@ To order core boards, follow the steps in [this video](https://youtu.be/69Sdn50F
 
 > Make sure to doublecheck the polarity of the electrolytic caps, diodes and ICs during the ordering process. You can use SPACE to rotate components on the JLCPCB interface.
 
+---
+
 # Through-hole components
 
 Both Core and UI boards have through-hole components that you'll need to obtain. We tried to design the Moduleur using only common components that are easy to get or substitute if they go out of stock. 
