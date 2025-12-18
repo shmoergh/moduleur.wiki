@@ -1,4 +1,4 @@
-# Summary
+Here's the high level PCB structure of the Moduleur:
 
 - Modules are built up of two PCBs: a Core and a UI board that connect through pin headers and sockets
 - There's a power supply unit (PSU) board that supplies +/-12V to the modules
