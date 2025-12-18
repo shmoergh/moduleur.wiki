@@ -25,7 +25,7 @@ Use this if you plan to use the modules in your own case.
 
 
 
-# Core and UI PCBs
+# Modules
 
 Each module are split into two physical PCBs:
 
