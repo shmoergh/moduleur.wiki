@@ -1,10 +1,10 @@
-### Moduleur Build Guide
+## Moduleur Build Guide
 
 [Overview](https://github.com/shmoergh/moduleur/wiki)
 
 [Prerequisites](https://github.com/shmoergh/moduleur/wiki/Prerequisites)
 
-#### Electronics
+### Electronics
 
 [Electronics overview](https://github.com/shmoergh/moduleur/wiki/Electronics-overview)
 
@@ -14,7 +14,7 @@
 
 [Building PCBs](https://github.com/shmoergh/moduleur/wiki/Building-PCBs)
 
-#### Enclosure
+### Enclosure
 
 [Enclosure options](https://github.com/shmoergh/moduleur/wiki/Enclosure-options)
 
@@ -22,8 +22,8 @@
 
 [Eurorack](https://github.com/shmoergh/moduleur/wiki/Using-in-Eurorack)
 
----
+### Misc
 
 [FAQ](https://github.com/shmoergh/moduleur/wiki/FAQ)
 
----
+
