@@ -13,6 +13,8 @@ Each module:
 
 At the same time, all modules are designed to **fit together mechanically and electrically** inside the Moduleur enclosure. Power distribution, signal levels, connectors, and mounting points are consistent across the system, allowing the modules to form a coherent instrument rather than a loose collection of boards.
 
+<br>
+
 # Standalone modules, shared system
 
 Although the modules are independent, they are designed with the Moduleur system in mind:
