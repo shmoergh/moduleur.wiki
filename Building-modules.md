@@ -40,7 +40,3 @@ The default patch board is the last one you need to connect to the system. The d
 ![1x40-536760-1612](https://github.com/user-attachments/assets/d796923f-1d49-41b0-b675-cd7fe5bf5cf8)
 
 <br>
-
-# Complete hardware BOM for PCBs
-
-TK
