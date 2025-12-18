@@ -26,7 +26,7 @@ CPL/positions file: positions.csv
 
 <br>
 
-### ⚠️ WATCH OUT
+### ⚠️ GOTCHAS
 
 > BOM files for core boards may contain both SMD and THT components. THT components don't have to be placed by JLCPCB. 
 
