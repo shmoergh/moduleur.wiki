@@ -16,7 +16,7 @@ CPL/positions file: positions.csv
 
 To order core boards, follow the steps in [this video](https://youtu.be/69Sdn50Fk9Y).
 
-## ⚠️ WATCH OUT
+### ⚠️ WATCH OUT
 
 - BOM files for core boards may contain both SMD and THT components. THT components don't have to be placed by JLCPCB. 
 - Part numbers in the BOMs might be outdated so make sure that all SMD components are actually on stock and if not, you selected a substitute component.
