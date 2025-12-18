@@ -4,7 +4,7 @@ As a first step in the build process you'll need to order your PCBs. Both the UI
 
 UI boards only have through hole (THT) components so the ordering process is pretty easy. The `production` folder in each module contains a zip file which has all the Gerber files that are needed for you to order the board from JLCPCB. [Here's a short video](https://youtu.be/DByv_oIAUYg) that shows how to order the THT-only UI boards.
 
-<br><br>
+<br>
 
 # Core boards
 
@@ -26,7 +26,7 @@ To order core boards, follow the steps in [this video](https://youtu.be/69Sdn50F
 
 > Make sure to doublecheck the polarity of the electrolytic caps, diodes and ICs during the ordering process. You can use SPACE to rotate components on the JLCPCB interface.
 
----
+<br>
 
 # Through-hole components
 
