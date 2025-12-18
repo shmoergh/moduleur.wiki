@@ -2,6 +2,8 @@ This page describes the high-level structure of the Shmøergh Moduleur electroni
 
 The Moduleur is not a single circuit board, but a system built from multiple independent modules that together form a complete synthesizer.
 
+<br>
+
 # Modular architecture
 
 The Moduleur consists of **individual functional modules** such as oscillators, filters, envelopes, VCAs, utilities, and a digital Brain module.
