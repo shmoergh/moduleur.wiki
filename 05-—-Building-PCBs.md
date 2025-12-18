@@ -1,6 +1,6 @@
 # Soldering
 
-We assume that you know how to solder so this build guide is not going to detail these technical details. We recommend to follow general PCB build guidelines when working on the modules:
+We assume that you know how to read schematics and solder by following it, so this build guide is not going to detail these techniques. We recommend to follow general PCB build guidelines when working on the modules:
 
 - Use the provided KiCad files for your main soldering guide, component positioning and polarity.
 - For practical reasons, first solder small components like resistors, ceramic disc caps, diodes etc.
