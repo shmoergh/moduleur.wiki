@@ -30,7 +30,7 @@ For the through-hole components you'll find a `[module-name]-full-bom.csv` file 
 
 ### ⚠️ WATCH OUT
 
-The full BOM files contain both the SMD _and_ the through-hole components. If you use JLCPCB to assemble the SMD components, obviously you need to only order through-hole components.
+> The full BOM files contain both the SMD _and_ the through-hole components. If you use JLCPCB to assemble the SMD components, obviously you need to only order through-hole components.
 
 ## Pots
 
