@@ -1,5 +1,7 @@
 As a first step in the build process you'll need to order your PCBs. Both the UI and Core boards of each module have a `production` folder which contains the necessary files for ordering PCBs from JLCPCB. If you want to order your boards from another manufacturer you'll need to prepare the Gerber files, BOMs and position files specific to the manufacturer.
 
+<br>
+
 # UI boards
 
 UI boards only have through hole (THT) components so the ordering process is pretty easy. The `production` folder in each module contains a zip file which has all the Gerber files that are needed for you to order the board from JLCPCB. [Here's a short video](https://youtu.be/DByv_oIAUYg) that shows how to order the THT-only UI boards.
