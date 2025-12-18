@@ -1,4 +1,4 @@
-As a first step in the build process you'll need to order your PCBs. Both the UI and Core boards of each module has a `production` folder which contains the necessary files for ordering PCBs from JLCPCB. If you want to order your boards from another manufacturer you'll need to prepare the Gerber files, BOMs and position files specific to the manufacturer.
+As a first step in the build process you'll need to order your PCBs. Both the UI and Core boards of each module have a `production` folder which contains the necessary files for ordering PCBs from JLCPCB. If you want to order your boards from another manufacturer you'll need to prepare the Gerber files, BOMs and position files specific to the manufacturer.
 
 # UI boards
 
