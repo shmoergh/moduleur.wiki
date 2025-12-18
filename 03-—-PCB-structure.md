@@ -1,10 +1,12 @@
-# PCB structure
+# Power
 
-## Core and UI PCBs
+TK
+
+# Core and UI PCBs
 
 Most modules are split into two physical PCBs:
 
-### Core PCB
+## Core PCB
 The Core PCB contains the core functions of a module:
 - audio path
 - control voltages
@@ -13,7 +15,7 @@ The Core PCB contains the core functions of a module:
 
 The Core PCB defines how the module works electrically.
 
-### UI PCB
+## UI PCB
 The UI PCB contains the user interface components:
 - potentiometers
 - buttons
@@ -29,7 +31,7 @@ This separation:
 
 Some simpler modules only use a Core PCB, while others use both a Core and a UI PCB.
 
-## Default patch PCB
+# Default patch PCB
 
 In addition to the individual modules, the Moduleur includes a **default patch PCB**.
 
@@ -42,7 +44,7 @@ The default patch:
 
 With patch cables inserted, the system behaves like a fully modular synthesizer. Without them, it behaves like a pre-wired instrument.
 
-## Board stack
+# Board stack
 
 Moduleur modules are built as a **stack of PCBs** mounted behind the front panel. 
 
@@ -64,7 +66,3 @@ The default patch PCB can be omitted or ignored if the module is used in a fully
 Make sure to mix and match male/male and female/male spacers.
 
 Electrical connections between the boards are made exclusively through the pin header/socket interfaces shown in the diagram.
-
-# Power
-
-TK
