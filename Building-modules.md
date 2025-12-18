@@ -12,7 +12,18 @@ We assume that you know how to read schematics, you can solder, so this build gu
 
 # Module specific build steps
 
-👉 Some modules have specific build steps which are detailed in each module's README file. **Make sure you read the README for each module before building it.**
+### ⚠️ WATCH OUT
+
+> Some modules have specific build steps which are detailed in each module's README file. **Make sure you read the README for each module before building it.**
+
+1. [PSU](https://github.com/shmoergh/moduleur/tree/main/modules/01-psu)
+2. [VCO](https://github.com/shmoergh/moduleur/tree/main/modules/02-vco)
+3. [Mixer & sidechain compressor](https://github.com/shmoergh/moduleur/tree/main/modules/03-sidechain-mixer)
+4. [VCF](https://github.com/shmoergh/moduleur/tree/main/modules/04-vcf)
+5. [ADSR & VCA](https://github.com/shmoergh/moduleur/tree/main/modules/05-adsr-vca)
+6. [Utils + Output](https://github.com/shmoergh/moduleur/tree/main/modules/06-utils-output)
+7. [Brain](https://github.com/shmoergh/moduleur/tree/main/modules/07-brain)
+8. [Default Patch](https://github.com/shmoergh/moduleur/tree/main/modules/08-default-patch)
 
 <br>
 
