@@ -4,7 +4,10 @@ As a first step in the build process you'll need to order your PCBs. Both the UI
 
 # UI boards
 
-UI boards only have through hole (THT) components so the ordering process is pretty easy. The `production` folder in each module contains a zip file which has all the Gerber files that are needed for you to order the board from JLCPCB. [Here's a short video](https://youtu.be/DByv_oIAUYg) that shows how to order the THT-only UI boards.
+UI boards only have through hole (THT) components so the ordering process is pretty easy. The `production` folder in each module contains a zip file which has all the Gerber files that are needed for you to order the board from JLCPCB.
+
+### 📹 VIDEO
+> [How to order the THT-only UI boards](https://youtu.be/DByv_oIAUYg)
 
 <br>
 
@@ -18,7 +21,10 @@ BOM: bom.csv
 CPL/positions file: positions.csv
 ```
 
-To order core boards, follow the steps in [this video](https://youtu.be/69Sdn50Fk9Y).
+### 📹 VIDEO
+> [How to order Core boards](https://youtu.be/69Sdn50Fk9Y).
+
+<br>
 
 ### ⚠️ WATCH OUT
 
