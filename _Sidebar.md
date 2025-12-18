@@ -4,6 +4,8 @@
 ### [Prerequisites](https://github.com/shmoergh/moduleur/wiki/Prerequisites)
 ### [Build steps](https://github.com/shmoergh/moduleur/wiki/Build-steps)
 
+<br>
+
 ## Electronics
 
 ### [Electronics design](https://github.com/shmoergh/moduleur/wiki/Electronics-design)
