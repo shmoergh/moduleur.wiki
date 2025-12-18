@@ -4,7 +4,7 @@ For the through-hole components you'll find a `[module-name]-full-bom.csv` file 
 
 ### ⚠️ GOTCHAS
 
-> Both Core and UI boards have through-hole components.
+> Both Core and UI boards have through-hole components that you'll need to order.
 
 > The full BOM files contain both the SMD _and_ the through-hole components. If you use JLCPCB to assemble the SMD components, obviously you need to only order components the components where the vendor is _not_ JLCPCB. 
 
