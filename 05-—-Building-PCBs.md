@@ -8,19 +8,14 @@ We assume that you know how to read schematics, you can solder, so this build gu
 - Once you finished soldering all components, doublecheck again all solder joints make sure you didn't create any bridges.
 - Before plugging the power connector to any module, make sure you don't have short between +12V, -12V and GND.
 
----
 
 # Module specific build steps
 
 👉 Some modules have specific build steps which are detailed in each module's README file. **Make sure you read the README for each module before building it.**
 
----
-
 # Connecting UI + Core boards
 
 Once you finished the Core and UI boards you'll need to connect them via pin headers and sockets, and using M3x12mm spacers. **We highly recommend unplugging all existing modules from the power supply before testing new modules for the first time.**
-
----
 
 # Powering the modules
 
@@ -37,8 +32,6 @@ Due to the limited space, if you're using the modules in the Moduleur enclosure 
 Fortunately it's very simple to create these cables, here's a video how:
 
 [TK: video]
-
----
 
 # Connecting the Default patch board
 
