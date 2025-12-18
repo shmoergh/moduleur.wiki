@@ -1,8 +1,6 @@
 ---
 
-🚧🚧🚧
-> The Build Guide is under construction.
-🚧🚧🚧
+> 🚧🚧🚧 The Build Guide is under construction. 🚧🚧🚧
 
 ---
 
