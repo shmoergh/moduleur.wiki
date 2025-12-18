@@ -18,9 +18,9 @@ To order core boards, follow the steps in [this video](https://youtu.be/69Sdn50F
 
 ### ⚠️ WATCH OUT
 
-- BOM files for core boards may contain both SMD and THT components. THT components don't have to be placed by JLCPCB. 
-- Part numbers in the BOMs might be outdated so make sure that all SMD components are actually on stock and if not, you selected a substitute component.
-- Make sure to doublecheck the polarity of the electrolytic caps, diodes and ICs during the ordering process. You can use SPACE to rotate components on the JLCPCB interface.
+> - BOM files for core boards may contain both SMD and THT components. THT components don't have to be placed by JLCPCB. 
+> - Part numbers in the BOMs might be outdated so make sure that all SMD components are actually on stock and if not, you selected a substitute component.
+> - Make sure to doublecheck the polarity of the electrolytic caps, diodes and ICs during the ordering process. You can use SPACE to rotate components on the JLCPCB interface.
 
 # Through-hole components
 
