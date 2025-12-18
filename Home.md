@@ -6,8 +6,6 @@
 
 This guide helps you build the Shmøergh Moduleur. Before jumping into ordering PCBs and soldering **read it carefully** to understand the high level design choices and have an idea about the size of the project.
 
-<br>
-
 # What can you expect?
 
 This is not a beginner project. You'll need to work with electronics, get an enclosure manufactured, 3D print stuff and assemble things. We do our best to provide you all the details in this guide to get a complete synth at the end.
