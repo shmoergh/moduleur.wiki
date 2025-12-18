@@ -15,6 +15,7 @@
 ### [Powering modules](https://github.com/shmoergh/moduleur/wiki/Powering-modules)
 ### [Hardware for electronics](https://github.com/shmoergh/moduleur/wiki/Additional-hardware-for-electronics)
 
+<br>
 
 ## Enclosure
 
@@ -23,6 +24,7 @@
 ### [Building the enclosure](https://github.com/shmoergh/moduleur/wiki/Enclosure-build)
 ### [Assemble modules in enclosure](https://github.com/shmoergh/moduleur/wiki/Assemble-modules-in-enclosure)
 
+<br>
 
 ## Misc
 ### [Eurorack](https://github.com/shmoergh/moduleur/wiki/Using-in-Eurorack)
