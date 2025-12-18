@@ -19,3 +19,5 @@ Once you finished the Core and UI boards you'll need to connect them via pin hea
 # Connecting the Default patch board
 
 The default patch board is the last one you need to connect to the system. The default patch board goes through the Core board (without connecting to it electrically) and connects to the UI boards. Because of this setup you'll need to use long (12-15mm) pin headers on the default patch board.
+
+![1x40-536760-1612](https://github.com/user-attachments/assets/d796923f-1d49-41b0-b675-cd7fe5bf5cf8)
