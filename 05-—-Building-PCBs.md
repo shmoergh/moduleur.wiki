@@ -8,6 +8,10 @@ We assume that you know how to solder so this build guide is not going to detail
 - Once you finished soldering all components, doublecheck again all solder joints make sure you didn't create any bridges.
 - Before plugging the power connector to any module, make sure you don't have short between +12V, -12V and GND.
 
+# Module specific build steps
+
+👉 Some modules have specific build steps which are detailed in each module's README file. **Make sure you read the README for each module before building it.**
+
 # Connecting UI + Core boards
 
 Once you finished the Core and UI boards you'll need to connect them via pin headers and sockets, and using M3x12mm spacers. **We highly recommend unplugging all existing modules from the power supply before testing new modules for the first time.**
