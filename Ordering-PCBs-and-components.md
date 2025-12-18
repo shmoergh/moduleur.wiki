@@ -22,7 +22,7 @@ CPL/positions file: positions.csv
 ```
 
 ### 📹 VIDEO
-> [How to order Core boards](https://youtu.be/69Sdn50Fk9Y).
+> [How to order Core boards](https://youtu.be/69Sdn50Fk9Y)
 
 <br>
 
