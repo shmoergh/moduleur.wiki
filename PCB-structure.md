@@ -86,6 +86,8 @@ The default patch:
 
 Inserting a patch cable in any of the jacks breaks the default connection which makes the system behave like a fully modular synthesizer. Without them, it behaves like a pre-wired instrument.
 
+<br>
+
 # Complete PCB stack
 
 Here's the physical board stack setup:
