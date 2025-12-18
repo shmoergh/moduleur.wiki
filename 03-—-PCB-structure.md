@@ -42,7 +42,16 @@ The default patch:
 - does not prevent external patching
 - can be overridden or ignored entirely
 
-With patch cables inserted, the system behaves like a fully modular synthesizer. Without them, it behaves like a pre-wired instrument.
+## Default patch signal flow
+
+<img src="https://github.com/user-attachments/assets/f17212bf-a2a2-42c0-a767-3337ec9d6ac0" />
+
+<img src="https://github.com/user-attachments/assets/055741c4-10dd-4201-844a-cecb6a2728db" />
+
+
+## Breaking the default connections
+
+Inserting a patch cable in any of the jacks breaks the default connection which makes the system behave like a fully modular synthesizer. Without them, it behaves like a pre-wired instrument.
 
 # Board stack
 
