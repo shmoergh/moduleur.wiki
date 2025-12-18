@@ -9,7 +9,8 @@
 ### [Electronics overview](https://github.com/shmoergh/moduleur/wiki/Electronics-overview)
 ### [PCB structure](https://github.com/shmoergh/moduleur/wiki/PCB-structure)
 ### [Ordering PCBs and components](https://github.com/shmoergh/moduleur/wiki/Ordering-PCBs-and-components)
-### [Building PCBs](https://github.com/shmoergh/moduleur/wiki/Building-PCBs)
+### [Building Core & UI PCBs](https://github.com/shmoergh/moduleur/wiki/Building-Core-&-UI-PCBs)
+### [Powering modules](https://github.com/shmoergh/moduleur/wiki/Powering-modules)
 
 
 ## Enclosure
