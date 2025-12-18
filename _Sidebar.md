@@ -2,7 +2,7 @@
 
 ### [Overview](https://github.com/shmoergh/moduleur/wiki)
 ### [Prerequisites](https://github.com/shmoergh/moduleur/wiki/Prerequisites)
-
+### [Build steps](https://github.com/shmoergh/moduleur/wiki/Build-steps)
 
 ## Electronics
 
