@@ -83,9 +83,6 @@ The default patch:
 
 <img src="https://github.com/user-attachments/assets/055741c4-10dd-4201-844a-cecb6a2728db" />
 
-
-## Breaking the default connections
-
 Inserting a patch cable in any of the jacks breaks the default connection which makes the system behave like a fully modular synthesizer. Without them, it behaves like a pre-wired instrument.
 
 <br>
