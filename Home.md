@@ -16,6 +16,7 @@ As the name implies the Moduleur consists of individual modules which make up a 
 
 Once you finished all modules you can build an original **Moduleur enclosure** to house your modules, or make Eurorack panels and drop the modules in a case.
 
+<br>
 
 # Contents
 
