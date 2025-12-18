@@ -19,8 +19,8 @@ Once you finished all modules you can build an original Moduleur enclosure to ho
 #### Electronics
 - [Electronics overview](https://github.com/shmoergh/moduleur/wiki/02-—-Electronics-overview)
 - [PCB structure](https://github.com/shmoergh/moduleur/wiki/03-—-PCB-structure)
-- [Ordering PCBs](https://github.com/shmoergh/moduleur/wiki/04-—-Ordering-PCBs)
-- [Building PCBs](https://github.com/shmoergh/moduleur/wiki/05-—-Soldering-PCBs)
+- [Ordering PCBs](https://github.com/shmoergh/moduleur/wiki/04-—-Ordering-PCBs-and-components)
+- [Building PCBs](https://github.com/shmoergh/moduleur/wiki/05-—-Building-PCBs)
 
 #### Enclosure
 - [Enclosure options](https://github.com/shmoergh/moduleur/wiki/07-—-Enclosure-options)
