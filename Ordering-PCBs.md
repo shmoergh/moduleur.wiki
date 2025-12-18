@@ -30,7 +30,7 @@ CPL/positions file: positions.csv
 
 > BOM files for Core boards usually contain both SMD and through-hole (THT) components. THT components don't have to be placed by JLCPCB. 
 
-> Part numbers in the BOMs might be outdated so make sure that all SMD components are actually on stock and if not, you selected a substitute component.
+> Part numbers in the BOMs might be outdated so make sure that all SMD components are actually on stock and if not, select a substitute component.
 
 > Make sure to doublecheck the polarity of the electrolytic caps, diodes and ICs during the ordering process. You can use SPACE to rotate components on the JLCPCB interface.
 
