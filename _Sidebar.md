@@ -1,8 +1,7 @@
 ## Moduleur Build Guide
 
-[Overview](https://github.com/shmoergh/moduleur/wiki)
-
-[Prerequisites](https://github.com/shmoergh/moduleur/wiki/Prerequisites)
+- [Overview](https://github.com/shmoergh/moduleur/wiki)
+- [Prerequisites](https://github.com/shmoergh/moduleur/wiki/Prerequisites)
 
 ### Electronics
 
