@@ -4,6 +4,8 @@ Here's the high level PCB structure of the Moduleur:
 - There's a power supply unit (PSU) board that supplies +/-12V to the modules
 - There's an optional passive board called "Default patch", which pre-patches modules inside the synth — essentially making the Moduleur semi-modular
 
+<br>
+
 # Power
 
 There are two PSU (power supply unit) PCB designs available in the design files. Both boards use the same base design, the difference is in the number of connector and the pi
@@ -23,7 +25,7 @@ Use this if you plan to use the modules in your own case.
 
 <img src="https://github.com/user-attachments/assets/ac6f63bd-7556-4eb8-8a26-76de8519ffaf" />
 
-
+<br>
 
 # Modules
 
@@ -59,6 +61,8 @@ The two boards connect to each other through pin headers and sockets, and using 
 ![526785602-45fe7d65-75ba-4da5-8974-eae64c340a32-2](https://github.com/user-attachments/assets/e647bd37-4a76-4fab-a4d0-9a95ab173c67)
 
 Some simpler modules only use a Core PCB, while others use both a Core and a UI PCB.
+
+<br>
 
 # Default patch
 
