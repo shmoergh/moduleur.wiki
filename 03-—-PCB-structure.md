@@ -1,6 +1,23 @@
 # Power
 
-TK
+There are two PSU (power supply unit) PCB designs available in the design files. Both boards use the same base design, the difference is in the number of connector and the pi
+
+## [PSU for the Moduleur enclosure](https://github.com/shmoergh/moduleur/tree/main/modules/01-psu/electronics/moduleur-enclosure)
+
+A special PSU board with 4 power connectors, designed for the Moduleur enclosure. Uses right angle 16 pin headers that welcomes Eurorack cables. To power the 8 modules of the Moduleur you'll need Eurorack cables with an extra floating pin socket on each cable. [Read more here &rarr;](https://github.com/shmoergh/moduleur/wiki/05-—-Building-PCBs#powering-the-modules).
+
+<img src="https://github.com/user-attachments/assets/80331aac-a125-4886-a221-7db87a854dea" />
+
+<img src="https://github.com/user-attachments/assets/7833cc7a-7746-43af-9754-bb1a5e535b79" />
+
+
+## [Eurorack PSU board](https://github.com/shmoergh/moduleur/tree/main/modules/01-psu/electronics/eurorack-8-out)
+
+Use this if you plan to use the modules in your own case.
+
+<img src="https://github.com/user-attachments/assets/ac6f63bd-7556-4eb8-8a26-76de8519ffaf" />
+
+
 
 # Core and UI PCBs
 
