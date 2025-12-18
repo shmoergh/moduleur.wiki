@@ -5,4 +5,3 @@ Assuming you want to build the whole system, here are the steps that you'll typi
 3. [Get enclosure manufactured](https://github.com/shmoergh/moduleur/wiki/Enclosure-manufacturing)
 4. [Build enclosure](https://github.com/shmoergh/moduleur/wiki/Enclosure-build)
 5. [Assemble modules in enclosure](https://github.com/shmoergh/moduleur/wiki/Assemble-modules-in-enclosure)
-6. Play
