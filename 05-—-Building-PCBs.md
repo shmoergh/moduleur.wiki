@@ -2,7 +2,7 @@
 
 We assume that you know how to solder so this build guide is not going to detail these technical details. We recommend to follow general PCB build guidelines when working on the modules:
 
-- Use the provided KiCad files for component positioning and polarity.
+- Use the provided KiCad files for your main soldering guide, component positioning and polarity.
 - For practical reasons, first solder small components like resistors, ceramic disc caps, diodes etc.
 - Make sure polarity and pin numbering is correct for all diodes, polarized caps and ICs.
 - Once you finished soldering all components, doublecheck again all solder joints make sure you didn't create any bridges.
