@@ -2,6 +2,8 @@ The Moduleur is not a beginner project and you are expected to be comfortable wi
 
 You need to thoroughly understand how each module of the Moduleur works before you assembly one. The best way to do that is to study the provided KiCAD schematics and PCB files.
 
+<br>
+
 # Tools
 
 ### Electronics
