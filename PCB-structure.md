@@ -31,6 +31,9 @@ Use this if you plan to use the modules in your own case.
 
 Each module are split into two physical PCBs:
 
+- a Core PCB
+- and a UI PCB
+
 ## Core PCB
 The Core PCB contains the core functions of a module:
 - audio path
