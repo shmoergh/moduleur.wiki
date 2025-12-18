@@ -25,3 +25,5 @@
 ---
 
 [FAQ](https://github.com/shmoergh/moduleur/wiki/FAQ)
+
+---
