@@ -11,9 +11,10 @@
 ### [Electronics design](https://github.com/shmoergh/moduleur/wiki/Electronics-design)
 ### [PCB structure](https://github.com/shmoergh/moduleur/wiki/PCB-structure)
 ### [Ordering PCBs and components](https://github.com/shmoergh/moduleur/wiki/Ordering-PCBs-and-components)
+### [Hardware for electronics](https://github.com/shmoergh/moduleur/wiki/Additional-hardware-for-electronics)
 ### [Building modules](https://github.com/shmoergh/moduleur/wiki/Building-modules)
 ### [Powering modules](https://github.com/shmoergh/moduleur/wiki/Powering-modules)
-### [Hardware for electronics](https://github.com/shmoergh/moduleur/wiki/Additional-hardware-for-electronics)
+
 
 <br>
 
