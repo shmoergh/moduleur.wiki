@@ -15,12 +15,14 @@
 
 ## Enclosure
 
-### [Enclosure options](https://github.com/shmoergh/moduleur/wiki/Enclosure-options)
-### [Moduleur enclosure](https://github.com/shmoergh/moduleur/wiki/Building-the-Moduleur-enclosure)
-### [Eurorack](https://github.com/shmoergh/moduleur/wiki/Using-in-Eurorack)
+### [Enclosure design](https://github.com/shmoergh/moduleur/wiki/Enclosure-design)
+### [Manufacturing](https://github.com/shmoergh/moduleur/wiki/Enclosure-manufacturing)
+### [Build enclosure](https://github.com/shmoergh/moduleur/wiki/Enclosure-build)
+### [Assemble modules in enclosure](https://github.com/shmoergh/moduleur/wiki/Assemble-modules-in-enclosure)
 
 
 ## Misc
+### [Eurorack](https://github.com/shmoergh/moduleur/wiki/Using-in-Eurorack)
 ### [FAQ](https://github.com/shmoergh/moduleur/wiki/FAQ)
 
 
