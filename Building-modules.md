@@ -14,7 +14,7 @@ We assume that you know how to read schematics, you can solder, so this build gu
 
 ### ⚠️ WATCH OUT
 
-> Some modules have specific build instructions which are detailed in each module's README file. **Make sure you read the README for each module before building it.**
+> Each module have specific build instructions which are detailed in each module's README file. **Make sure you read the README for each module before building it.**
 
 1. [PSU](https://github.com/shmoergh/moduleur/tree/main/modules/01-psu)
 2. [VCO](https://github.com/shmoergh/moduleur/tree/main/modules/02-vco)
