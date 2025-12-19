@@ -1,8 +1,8 @@
-High level PCB structure of the Moduleur:
+The complete Moduleur system consists of 18 PCBs:
 
-- Each module is built up of two PCBs: a Core and a UI board that are connected through pin headers and sockets
-- The power supply unit (PSU) board supplies +/-12V to the modules
-- The optional passive board called "Default patch" pre-patches modules inside the synth — essentially making the Moduleur semi-modular
+- Module PCBs (8x2): Each module is built up of two PCBs: a Core and a UI board that are connected through pin headers and sockets
+- PSU PCB: The power supply unit (PSU) board supplies +/-12V to the modules
+- Default patch PCB: The optional passive board called "Default patch" pre-patches modules inside the synth — essentially making the Moduleur semi-modular
 
 <br>
 
