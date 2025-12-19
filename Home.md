@@ -10,7 +10,7 @@ This guide helps you build the Shmøergh Moduleur. Before jumping into ordering 
 
 # What can you expect?
 
-In one word: fun. You'll work with electronics, get an enclosure manufactured, 3D print stuff and assemble things. We do our best to provide you all the details in this guide to get a complete synth at the end.
+Fun. You'll work with electronics, get an enclosure manufactured, 3D print stuff and assemble things. We do our best to provide you all the details in this guide to get a complete synth at the end.
 
 As the name implies the Moduleur consists of individual modules which make up a pretty cool synth at the end. Each module is designed the same way so if you can build one, you pretty much will be able to build all of them.
 
