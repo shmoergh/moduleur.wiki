@@ -12,7 +12,9 @@ The modules are connected via spacers. Here's a list of hardware components you'
 
 # Power cables
 
-You'll need to make your power cable but it's very easy. (VIDEO SOON) Components you'll need for it:
+You'll need to make your power cable. (VIDEO SOON) 
+
+Required components for power cables:
 
 - 10 core ribbon cable: about 2m ([Example](https://www.hestore.hu/prod_10025047.html))
 - 10 pin IDC header connector: 8pcs ([Example](https://www.hestore.hu/prod_10025498.html))
