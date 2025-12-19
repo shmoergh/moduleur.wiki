@@ -8,7 +8,7 @@ The complete Moduleur system consists of 18 PCBs:
 
 # Power
 
-There are two PSU PCB designs available in the design files. Both boards use the same base design, the difference is in the number of connector and the pi
+There are two PSU PCB designs available in the design files. Both boards use the same base design, the difference is in the number of connector and the pin headers.
 
 ### [PSU for the Moduleur enclosure](https://github.com/shmoergh/moduleur/tree/main/modules/01-psu/electronics/moduleur-enclosure)
 
