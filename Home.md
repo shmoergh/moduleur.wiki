@@ -48,7 +48,7 @@ Once you finished all modules you can build an original **Moduleur enclosure** t
 
 [Enclosure design](https://github.com/shmoergh/moduleur/wiki/Enclosure-design)
 
-[Manufacturing](https://github.com/shmoergh/moduleur/wiki/Enclosure-manufacturing)
+[Getting enclosure parts](https://github.com/shmoergh/moduleur/wiki/Getting-enclosure-parts)
 
 [Building the enclosure](https://github.com/shmoergh/moduleur/wiki/Enclosure-build)
 
