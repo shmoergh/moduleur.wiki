@@ -19,4 +19,4 @@ The DIY enclosure consists of the following building blocks:
 3. Get screws, inserts, nuts
 4. Assemble the enclosure
 
-[Get enclosure parts](https://github.com/shmoergh/moduleur/wiki/Get-enclosure-parts) &rarr;
+[Getting enclosure parts &rarr;](https://github.com/shmoergh/moduleur/wiki/Getting-enclosure-parts)
