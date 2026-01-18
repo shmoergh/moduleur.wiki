@@ -24,7 +24,6 @@
 ### [Enclosure design](https://github.com/shmoergh/moduleur/wiki/Enclosure-design)
 ### [Manufacturing](https://github.com/shmoergh/moduleur/wiki/Enclosure-manufacturing)
 ### [Building the enclosure](https://github.com/shmoergh/moduleur/wiki/Enclosure-build)
-### [Assemble modules in enclosure](https://github.com/shmoergh/moduleur/wiki/Assemble-modules-in-enclosure)
 
 <br>
 
