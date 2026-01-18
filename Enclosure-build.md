@@ -1,7 +1,7 @@
 TK
 
-1. add menetbetétz to 3D printed top and bottom blocks
-2. screw corner fixtures to top and bottom blocks  (M3 screws -> menetbetét)
+1. add threaded inserts to 3D printed top and bottom blocks
+2. screw corner fixtures to top and bottom blocks  (M3 screws -> threaded inserts)
 3. screw PSU to corner fixtures of bottom block  (M3 screws with square nuts)
 4. insert 40mm spacers in corner fixtures
 5. screw front plate to corner fixtures  (M3 screws)
