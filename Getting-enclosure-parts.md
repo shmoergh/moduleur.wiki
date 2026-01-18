@@ -31,6 +31,11 @@ The top/bottom block is a single design with a Shmøergh logo on one side and ho
 
 <img src="https://github.com/user-attachments/assets/fb90665e-02fa-4059-bdf1-b4f98d132d88" />
 
+### Tips for 3D printing
+
+- In your slicer software, orient the corner fixtures on your print bed as shown on the image above. The slanted side allows you to print the part using less support.
+- For the top/bottom blocks, make sure to add 3-5mm brim and increase the print bed temperature to about 70°C to avoid warping
+
 ## 3. Order fasteners
 
 The BOM contains the list of necessary fasteners and additional hardware you'll need to assemble the front and back plates and the sides. We tried to stick to very commonly available parts, probably the best is to get them from your local hardware store but you'll also find some links in the BOM for online ordering. 
