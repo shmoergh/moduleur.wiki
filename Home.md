@@ -1,9 +1,3 @@
----
-
-> 🚧🚧🚧 The Build Guide is under construction. 🚧🚧🚧
-
----
-
 This guide helps you build the Shmøergh Moduleur. Before jumping into ordering PCBs and soldering **read it carefully** to understand the high level design choices and have an idea about the size of the project.
 
 <br>
