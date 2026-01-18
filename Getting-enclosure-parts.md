@@ -11,7 +11,7 @@ The front, back and side panels of the enclosure are basically empty PCBs with g
 - [Left side panel](https://github.com/shmoergh/moduleur/tree/main/enclosure/fr4/03-side-left)
 - [Right side panel](https://github.com/shmoergh/moduleur/tree/main/enclosure/fr4/04-side-right)
 
-### IMPORTANT NOTE: Using Bosch rails
+### Using Bosch rails?
 
 The enclosure has 10mm thick blocks at the top and the bottom sides. These blocks can either be 3D printed (see below), or alternatively you can use aluminum [Bosch rails](https://store.boschrexroth.com/en/hu/p/strut-profile-3842526817). Both allow you to attach accessories like handles or stands to the Moduleur, but using Bosch rails will give you more flexibility and it's also more sturdy. We realize that it's not that easy to get these rails that's why we designed a 3D printable version.
 
