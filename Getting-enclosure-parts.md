@@ -4,7 +4,7 @@ You can find all the parts for the Moduleur DIY enclosure in the [enclosure BOM]
 
 ## 1. Order FR4 panels
 
-The front, back and side panels of the enclosure are basically empty PCBs with graphics on it, made of FR4 material. You need to order them from JLCPCB just like you would with any other PCB. Make sure you order all sides:
+The front, back and side panels of the enclosure are basically empty PCBs with graphics on it, made of FR4 material. You need to order them from JLCPCB just like you would with any module's UI PCB — [here's how](https://github.com/shmoergh/moduleur/wiki/Ordering-PCBs#ui-boards). Make sure you order all sides:
 
 - [Front panel](https://github.com/shmoergh/moduleur/tree/main/enclosure/fr4/01-front)
 - [Back panel](https://github.com/shmoergh/moduleur/tree/main/enclosure/fr4/02-back)
