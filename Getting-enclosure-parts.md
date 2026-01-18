@@ -29,6 +29,8 @@ The enclosure houses a few 3D printed parts which you need to either print yours
 
 <img src="https://github.com/user-attachments/assets/0f162a76-101b-40a3-899b-c2a554fdc86b" />
 
+The top/bottom block is a single design with a Shmøergh logo on one side and holes for accessories on the other side. You can use either side on both the top or the bottom of the enclosure.
+
 ## 3. Order screws, nuts, threaded inserts, spacers
 
 The BOM contains the list of necessary assembly parts. Make sure you get them from your local shop or order online. If you plan to attach accessories to the top or bottom blocks, you'd need more M4 threaded inserts and M4 screws. 
