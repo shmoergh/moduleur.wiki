@@ -52,8 +52,6 @@ Once you finished all modules you can build an original **Moduleur enclosure** t
 
 [Building the enclosure](https://github.com/shmoergh/moduleur/wiki/Enclosure-build)
 
-[Assemble modules in enclosure](https://github.com/shmoergh/moduleur/wiki/Assemble-modules-in-enclosure)
-
 <br>
 
 ## Misc
