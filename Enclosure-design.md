@@ -24,4 +24,6 @@ The DIY enclosure consists of the following building blocks:
 
 The top and the bottom blocks can be either 3D printed or you can order aluminum [Bosch rails](https://store.boschrexroth.com/en/hu/p/strut-profile-3842526817). which allows you to design and attach more flexible accessories (handles, stands, passive modules etc) to the Moduleur.
 
+![IMG_3272](https://github.com/user-attachments/assets/ef5c9754-ab17-447a-a6f7-a1687663a4db)
+
 **👉 IMPORTANT: If you're using Bosch rails for the top and bottom blocks, make sure you order the Bosch compatible FR4 side panels from [this folder](https://github.com/shmoergh/moduleur/tree/main/enclosure/fr4/bosch-rail-sides) instead of regular ones.**
