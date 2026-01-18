@@ -33,4 +33,6 @@ The top/bottom block is a single design with a Shmøergh logo on one side and ho
 
 ## 3. Order fasteners
 
-The BOM contains the list of necessary fasteners and additional hardware you'll need to assemble the front and back plates and the sides. Make sure you get them from your local shop or order online. If you plan to attach accessories to the top or bottom blocks, you'd need more M4 threaded inserts and M4 screws. 
+The BOM contains the list of necessary fasteners and additional hardware you'll need to assemble the front and back plates and the sides. We tried to stick to very commonly available parts, probably the best is to get them from your local hardware store but you'll also find some links in the BOM for online ordering. 
+
+**Note: if you plan to attach accessories to the top or bottom blocks, you'd need more M4 threaded inserts and M4 screws.**
