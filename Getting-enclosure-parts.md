@@ -1,4 +1,6 @@
-Here is how to get all parts for the Moduleur DIY enclosure. 
+## BOM
+
+You can find all the parts for the Moduleur DIY enclosure in the [enclosure BOM](https://github.com/shmoergh/moduleur/blob/main/enclosure/enclosure-bom.csv).
 
 ## 1. Order FR4 panels
 
