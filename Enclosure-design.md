@@ -1,1 +1,1 @@
-Coming soon
+TK: overview of DIY enclosure design
