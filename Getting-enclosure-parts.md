@@ -25,7 +25,7 @@ The enclosure houses a few 3D printed parts which you need to either print yours
 
 <img src="https://github.com/user-attachments/assets/0f162a76-101b-40a3-899b-c2a554fdc86b" />
 
-The top/bottom block is a single design with a Shmøergh logo on one side and holes for accessories on the other side. You can use either side on both the top or the bottom of the enclosure.
+The top/bottom block is a single design with a Shmøergh logo on one side and holes for accessories on the other side. You can use either side on both the top or the bottom of the enclosure. **Print these only if you're _not_ using Bosch rails.**
 
 <img src="https://github.com/user-attachments/assets/28602a20-f740-4f7f-a8f8-fcf0782d2fae" />
 
