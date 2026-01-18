@@ -1,5 +1,7 @@
 We made an enclosure design to house all the components in one single box and allow for attachments. The original version is built from aluminum with powder coated panel design. We acknowledge this is quite a barrier for many DIYers so we designed the same enclosure using parts that can be easily ordered and/or built at home.
 
+<img src="https://github.com/user-attachments/assets/b755cece-7f16-42a0-ac8c-d23a95bc2a01" />
+
 ## Building blocks
 
 The DIY enclosure consists of the following building blocks:
