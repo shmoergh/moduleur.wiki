@@ -9,6 +9,6 @@ TK
 7. screw front plate to side fixtures (M3 screws)
 8. insert M4 nut to each side fixtures
 9. screw both side plates (M4 screws)
-10. add all modules
+10. insert/screw all modules
 11. connect modules to PSU
 12. screw bottom plate to fixtures (M3 screws + legs)
