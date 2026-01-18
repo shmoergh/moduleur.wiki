@@ -23,9 +23,12 @@ The top and the bottom blocks can be either 3D printed or you can order aluminum
 
 The enclosure houses a few 3D printed parts which you need to either print yourself or get printed with a third party service. Here are the 3D printed parts:
 
-<img src="https://github.com/user-attachments/assets/d3b16920-9ca2-429c-8275-f63dac234462" />
+<img src="https://github.com/user-attachments/assets/28602a20-f740-4f7f-a8f8-fcf0782d2fae" />
 
 <img src="https://github.com/user-attachments/assets/fb90665e-02fa-4059-bdf1-b4f98d132d88" />
 
+<img src="https://github.com/user-attachments/assets/0f162a76-101b-40a3-899b-c2a554fdc86b" />
 
-## Order screws, threaded inserts, spacers
+## 3. Order screws, nuts, threaded inserts, spacers
+
+The BOM contains the list of necessary assembly parts. Make sure you get them from your local shop or order online. If you plan to attach accessories to the top or bottom blocks, you'd need more M4 threaded inserts and M4 screws. 
