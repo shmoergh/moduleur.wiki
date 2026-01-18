@@ -13,7 +13,7 @@ The front, back and side panels of the enclosure are basically empty PCBs with g
 
 ### IMPORTANT NOTE: Using Bosch rails
 
-The enclosure has 10mm thick blocks at the top and the bottom sides. These blocks can either be 3D printed, or alternatively you can use aluminum [Bosch rails](https://store.boschrexroth.com/en/hu/p/strut-profile-3842526817). Both allow you to attach accessories (handles, stands, passive modules etc) to the Moduleur, but using Bosch rails gives more flexibility.
+The enclosure has 10mm thick blocks at the top and the bottom sides. These blocks can either be 3D printed (see below), or alternatively you can use aluminum [Bosch rails](https://store.boschrexroth.com/en/hu/p/strut-profile-3842526817). Both allow you to attach accessories (handles, stands, passive modules etc) to the Moduleur, but using Bosch rails gives more flexibility.
 
 **👉 If you're using Bosch rails for the top and bottom blocks, make sure you order the Bosch compatible FR4 side panels from [this folder](https://github.com/shmoergh/moduleur/tree/main/enclosure/fr4/bosch-rail-sides) instead of regular ones.**
 
@@ -23,13 +23,13 @@ The enclosure has 10mm thick blocks at the top and the bottom sides. These block
 
 The enclosure houses a few 3D printed parts which you need to either print yourself or get printed with a third party service. Here are the 3D printed parts:
 
-<img src="https://github.com/user-attachments/assets/28602a20-f740-4f7f-a8f8-fcf0782d2fae" />
-
-<img src="https://github.com/user-attachments/assets/fb90665e-02fa-4059-bdf1-b4f98d132d88" />
-
 <img src="https://github.com/user-attachments/assets/0f162a76-101b-40a3-899b-c2a554fdc86b" />
 
 The top/bottom block is a single design with a Shmøergh logo on one side and holes for accessories on the other side. You can use either side on both the top or the bottom of the enclosure.
+
+<img src="https://github.com/user-attachments/assets/28602a20-f740-4f7f-a8f8-fcf0782d2fae" />
+
+<img src="https://github.com/user-attachments/assets/fb90665e-02fa-4059-bdf1-b4f98d132d88" />
 
 ## 3. Order screws, nuts, threaded inserts, spacers
 
