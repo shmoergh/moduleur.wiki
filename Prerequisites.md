@@ -16,7 +16,7 @@ You need to thoroughly understand how each module of the Moduleur works before y
 - A controller with CV/Gate output (e.g. Arturia Keystep) [recommended], or a MIDI keyboard
 
 ### Enclosure
-- M3 and M4 screwdrivers
+- M3 and M4 hex screwdrivers
 
 <br>
 
