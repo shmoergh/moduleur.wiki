@@ -25,8 +25,11 @@ Insert 40mm spacers in the corner fixtures and insert 10mm spacers in the middle
 <img width="600" alt="Screenshot 2026-01-20 at 20 14 19" src="https://github.com/user-attachments/assets/8a08ba45-e014-4942-988f-4891f37ec839" />
 
 ## 4. add the front plate
-    - screw the front plate on the corner and middle fixtures with M3 screws (optionally with plastic washers)
-    - turn the enclosure over and add one 40mm spacer in the middle and screw it in through the front plate with an M3 screw
+Screw the front plate on the corner and middle fixtures with M3 screws (optionally with plastic washers)
+<img width="600" alt="Screenshot 2026-01-20 at 20 20 14" src="https://github.com/user-attachments/assets/bb4245e2-5cd4-41c6-b34a-3e64ce3ec661" />
+
+Turn the enclosure over and add one 40mm spacer in the middle and screw it in through the front plate with an M3 screw
+<img width="600" alt="Screenshot 2026-01-20 at 20 24 37" src="https://github.com/user-attachments/assets/369f021e-0157-4e7c-b08b-574a48eb3292" />
 
 ## 5. add all modules and connect them to the PSU
     - add the modules (start with the BRAIN) and screw them each on the front plate with four M3 screws
@@ -34,6 +37,7 @@ Insert 40mm spacers in the corner fixtures and insert 10mm spacers in the middle
 ## 6. (optional) connect the default patch board
 
 ## 7. screw on the bottom plate and its legs
+    - add the missing two 10mm spacers in the middle fixtures
     - screw the bottom plate on the middle fixtures and the spacer in the very middle of the enclosure with M3 screws
     - screw on the four legs with their M3 screws in the four corners
 
