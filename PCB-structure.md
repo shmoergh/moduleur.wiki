@@ -21,7 +21,7 @@ A special PSU board with 4 power connectors, designed for the Moduleur enclosure
 
 ### [Eurorack PSU board](https://github.com/shmoergh/moduleur/tree/main/modules/01-psu/electronics/eurorack-8-out)
 
-Use this if you plan to use the modules in your own case.
+Use this if you plan to use the modules in a custom Eurorack case.
 
 <img src="https://github.com/user-attachments/assets/ac6f63bd-7556-4eb8-8a26-76de8519ffaf" />
 
