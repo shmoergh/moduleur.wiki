@@ -8,7 +8,7 @@ Fun. You'll work with electronics, get an enclosure manufactured, 3D print stuff
 
 As the name implies the Moduleur consists of individual modules which make up a pretty cool synth at the end. Each module is designed the same way so if you can build one, you pretty much will be able to build all of them.
 
-Once you finished all modules you can build an original **Moduleur enclosure** to house your modules, or make Eurorack panels and drop the modules in a case.
+Once you finished all modules you can build a **DIY Moduleur enclosure** made of FR4 (PCB) material to house your modules. Alternatively you can make Eurorack panels and drop the modules in a standard Eurorack case.
 
 <br>
 
