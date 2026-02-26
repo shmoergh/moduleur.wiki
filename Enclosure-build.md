@@ -58,7 +58,7 @@ The front and the backplate are connected electrically through the 40mm spacer i
 - Screw the bottom plate on the middle fixtures and the spacer in the very middle of the enclosure with M3 screws. Make sure that the "DESIGNED IN THE KULIPINTYÓ OF HUNGARY" text is _outside_.
 - Screw on the four legs with their M3 screws in the four corners
 
-# VOILÁ - you're done!
+# VOILÁ (vee-oh-LET/vjɔ-lɛt) - you're done!
 
 ![IMG_3619](https://github.com/user-attachments/assets/8776d404-0ad3-4cac-95fa-724c93049a77)
 
