@@ -39,6 +39,8 @@ Add the modules (start with the BRAIN) and screw them each on the front plate wi
 
 ## 6. (OPTIONAL) Connect the default patch board
 
+If you want to use the Moduleur as a semi-modular synth, this is the time to connect the default patch board.
+
 ## 7. Ground the front and backplate
 The Mixer, VCA and VCF components use scaled down voltages in their circuitry which makes them pick up environmental noise easily. We added a full-size ground layer in both the front and the backplate, which have to be connected to the system's GND (COMM) to shield noise.
 
@@ -57,3 +59,6 @@ The front and the backplate are connected electrically through the 40mm spacer i
 - Screw on the four legs with their M3 screws in the four corners
 
 # VOILÁ - you're done!
+
+![IMG_3619](https://github.com/user-attachments/assets/8776d404-0ad3-4cac-95fa-724c93049a77)
+
