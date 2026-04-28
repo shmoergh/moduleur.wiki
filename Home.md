@@ -36,6 +36,8 @@ Once you finished all modules you can build a **DIY Moduleur enclosure** made of
 
 [Powering modules](https://github.com/shmoergh/moduleur/wiki/Powering-modules)
 
+[Calibration](https://github.com/shmoergh/moduleur/wiki/Calibration)
+
 <br>
 
 ## Enclosure
