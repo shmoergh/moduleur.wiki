@@ -26,6 +26,8 @@ Once you finished all modules you can build a **DIY Moduleur enclosure** made of
 
 [PCB structure](https://github.com/shmoergh/moduleur/wiki/PCB-structure)
 
+[Hardware for electronics](https://github.com/shmoergh/moduleur/wiki/Additional-hardware-for-electronics)
+
 [Ordering PCBs and components](https://github.com/shmoergh/moduleur/wiki/Ordering-PCBs-and-components)
 
 [Ordering through hole components](https://github.com/shmoergh/moduleur/wiki/Ordering-through%E2%80%90hole-components)
@@ -33,8 +35,6 @@ Once you finished all modules you can build a **DIY Moduleur enclosure** made of
 [Building modules](https://github.com/shmoergh/moduleur/wiki/Building-modules)
 
 [Powering modules](https://github.com/shmoergh/moduleur/wiki/Powering-modules)
-
-[Hardware for electronics](https://github.com/shmoergh/moduleur/wiki/Additional-hardware-for-electronics)
 
 <br>
 
