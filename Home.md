@@ -1,3 +1,3 @@
-[Open the Moduleur Build guide &rarr;](https://www.shmoergh.com/guides/moduleur-build-guide/)
+[Open the Moduleur Build Guide on shmoergh.com &rarr;](https://www.shmoergh.com/guides/moduleur-build-guide/)
 
-Or download it from the Github repo.
+Download the Moduleur Build Guide PDF
